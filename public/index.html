@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <img src="school-logo.png" alt="Logo e shkollës" class="school-logo">
+            <h1>Task Manager</h1>
+            <p>Menaxho detyrat e tua çdo ditë!</p>
+        </header>
+
+        <div class="task-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Shkruaj një detyrë..."
+            >
+
+            <button onclick="addTask()">Shto</button>
+        </div>
+
+        <div class="task-section">
+            <h2>Lista e detyrave</h2>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">Nuk ke ende detyra!</p>
+        </div>
+
+        <footer>
+            <p>Task Manager - Projekti im</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: api
+    container_name: task-manager-api
+    restart: unless-stopped
+    expose:
+      - "3000"
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: web
+    container_name: task-manager-nginx
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
